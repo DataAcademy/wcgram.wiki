@@ -1,4 +1,4 @@
-Date: End of June
+### Date: End of June
 * Finishing the app
 * Making the communications plan
 * tagline for the app
@@ -11,14 +11,14 @@ Date: End of June
 * 100 signatures are needed to start the initiative 
 * Give the petition to the city council 
 
-Date: end of July
+### Date: end of July
 * Start with the conducting of the campaign 
 * August
 * Submit the petition
 * Report back to the supporters of the cause 
 * Evaluation 
 
-Resources: 
+### Resources: 
 * Logo 
 * Tagline
 * 5 catchy messages  
@@ -29,4 +29,4 @@ Resources:
 * Memes 
 * Spreadsheet of all media, bloggers and other contacts needed for promotion
 
-Logo and graphic materials uploaded here.
+_Logo and graphic materials uploaded here._
