@@ -29,4 +29,4 @@
 * Memes 
 * Spreadsheet of all media, bloggers and other contacts needed for promotion
 
-_Logo and graphic materials uploaded here._
+_Logo and graphic materials uploaded [here in this Google Drive folder](https://drive.google.com/folderview?id=0B82wq7KJEcHXfk1lYk5aNEFKQ1dlWVRKTEQ2SGxWbkxQaS1GYWdYcmNKd3h2ZHRGNkRmWEU&usp=sharing)
